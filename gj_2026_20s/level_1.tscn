@@ -12,3 +12,10 @@ grow_vertical = 2
 
 [node name="Main" parent="." unique_id=849067652 instance=ExtResource("1_3hls8")]
 layout_mode = 1
+
+[node name="MissionPanel" parent="Main/MarginContainer2" parent_id_path=PackedInt32Array(849067652, 1351362896) index="0" unique_id=1387857251]
+mission_1_text = "Move by dragging"
+mission_2_text = "Move by clicking"
+mission_3_text = "Move by keyboard"
+
+[editable path="Main"]

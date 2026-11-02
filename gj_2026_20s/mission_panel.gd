@@ -33,9 +33,12 @@ class_name MissionPanel
 @onready var mission_2: HBoxContainer = $MarginContainer/VBoxContainer/Mission2
 @onready var mission_3: HBoxContainer = $MarginContainer/VBoxContainer/Mission3
 
-@onready var mission_1s: HSeparator = $MarginContainer/Strikethrough/Mission1s
-@onready var mission_2s: HSeparator = $MarginContainer/Strikethrough/Mission2s
-@onready var mission_3s: HSeparator = $MarginContainer/Strikethrough/Mission3s
+@onready var mission_1s: Control = $MarginContainer/VBoxContainer/Mission1/Done/Mission1s
+@onready var mission_2s: Control = $MarginContainer/VBoxContainer/Mission2/Done/Mission2s
+@onready var mission_3s: Control = $MarginContainer/VBoxContainer/Mission3/Done/Mission3s
+
+@onready var panel: VBoxContainer = $MarginContainer/VBoxContainer
+
 
 const MOD_VISIBLE = Color.WHITE
 const MOD_TRANSPARENT = Color.TRANSPARENT
@@ -65,6 +68,17 @@ func _ready() -> void:
 	mission_2_text = mission_2_text
 	mission_3_text = mission_3_text
 
+	var x = func():
+		print(panel.size)
+		var s = Vector2(panel.size.x, 0)
+		mission_1s.custom_minimum_size = s
+		mission_2s.custom_minimum_size = s
+		mission_3s.custom_minimum_size = s
+	x.call_deferred()
+
+	mission_1_complete = true
+	mission_2_complete = true
+	mission_3_complete = true
 
 func mark_1(complete: bool) -> void:
 	if mission_1_complete == complete: return

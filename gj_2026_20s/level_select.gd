@@ -4,12 +4,13 @@ extends Control
 const MAIN = preload("uid://udwpgvak4apd")
 const LEVEL_1 = preload("uid://ivlbpcw1ftny")
 const LEVEL_2 = preload("uid://b0gj2lpqg6dnp")
+const LEVEL_3 = preload("uid://bthg3fwq73qrs")
 
 
 const scenes: Dictionary[int, PackedScene] = {
 	1: LEVEL_1,
 	2: LEVEL_2,
-	3: MAIN,
+	3: LEVEL_3,
 	4: MAIN,
 	5: MAIN,
 	6: MAIN,

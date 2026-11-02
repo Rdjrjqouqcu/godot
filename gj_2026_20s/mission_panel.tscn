@@ -41,6 +41,25 @@ layout_mode = 2
 text = "Stack on left pin"
 label_settings = ExtResource("2_1n6us")
 
+[node name="Done" type="Control" parent="MarginContainer/VBoxContainer/Mission1" unique_id=1905508120]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Mission1s" type="ColorRect" parent="MarginContainer/VBoxContainer/Mission1/Done" unique_id=780328400]
+custom_maximum_size = Vector2(-1, 2)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -2.0
+offset_bottom = 2.0
+grow_horizontal = 0
+grow_vertical = 2
+color = Color(1, 0, 0, 1)
+
 [node name="Mission2" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=243831091]
 layout_mode = 2
 
@@ -55,6 +74,25 @@ size_flags_vertical = 4
 layout_mode = 2
 text = "Stack on middle pin"
 label_settings = ExtResource("2_1n6us")
+
+[node name="Done" type="Control" parent="MarginContainer/VBoxContainer/Mission2" unique_id=1245548409]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Mission2s" type="ColorRect" parent="MarginContainer/VBoxContainer/Mission2/Done" unique_id=1708715654]
+custom_maximum_size = Vector2(-1, 2)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -2.0
+offset_bottom = 2.0
+grow_horizontal = 0
+grow_vertical = 2
+color = Color(1, 0, 0, 1)
 
 [node name="Mission3" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=29616605]
 layout_mode = 2
@@ -71,34 +109,21 @@ layout_mode = 2
 text = "Stack on right pin"
 label_settings = ExtResource("2_1n6us")
 
-[node name="Strikethrough" type="VBoxContainer" parent="MarginContainer" unique_id=1959375147]
+[node name="Done" type="Control" parent="MarginContainer/VBoxContainer/Mission3" unique_id=91227756]
 layout_mode = 2
-size_flags_vertical = 8
-alignment = 2
+size_flags_horizontal = 3
 
-[node name="Mission1s" type="HSeparator" parent="MarginContainer/Strikethrough" unique_id=631915807]
-modulate = Color(1, 1, 1, 0)
-layout_mode = 2
-size_flags_vertical = 4
-
-[node name="Control" type="Control" parent="MarginContainer/Strikethrough" unique_id=1447141498]
-custom_minimum_size = Vector2(0, 5)
-layout_mode = 2
-
-[node name="Mission2s" type="HSeparator" parent="MarginContainer/Strikethrough" unique_id=451087519]
-modulate = Color(1, 1, 1, 0)
-layout_mode = 2
-size_flags_vertical = 4
-
-[node name="Control2" type="Control" parent="MarginContainer/Strikethrough" unique_id=1883244968]
-custom_minimum_size = Vector2(0, 5)
-layout_mode = 2
-
-[node name="Mission3s" type="HSeparator" parent="MarginContainer/Strikethrough" unique_id=1958234989]
-modulate = Color(1, 1, 1, 0)
-layout_mode = 2
-size_flags_vertical = 4
-
-[node name="Control3" type="Control" parent="MarginContainer/Strikethrough" unique_id=940040182]
-custom_minimum_size = Vector2(0, 1)
-layout_mode = 2
+[node name="Mission3s" type="ColorRect" parent="MarginContainer/VBoxContainer/Mission3/Done" unique_id=441553699]
+custom_maximum_size = Vector2(-1, 2)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -2.0
+offset_bottom = 2.0
+grow_horizontal = 0
+grow_vertical = 2
+color = Color(1, 0, 0, 1)
