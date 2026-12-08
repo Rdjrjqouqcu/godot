@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dy4rerpd2ydgx"]
+
+[node name="BoardSlot" type="MarginContainer" unique_id=80574491]
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 4
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=351726877]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=1325898089]
+layout_mode = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 4
+
+[node name="ColorRect" type="ColorRect" parent="Panel/MarginContainer" unique_id=1280320606]
+custom_minimum_size = Vector2(64, 64)
+custom_maximum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.44054997, 0.42299998, 0.45, 1)

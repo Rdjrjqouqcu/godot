@@ -1,0 +1,401 @@
+[gd_scene format=3 uid="uid://bdjhusgtr2yux"]
+
+[ext_resource type="PackedScene" uid="uid://dy4rerpd2ydgx" path="res://board_slot.tscn" id="1_f3sb7"]
+[ext_resource type="Shader" uid="uid://dyjtejd4wpkda" path="res://trippy_background.gdshader" id="1_fj7yv"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_3qhgt"]
+shader = ExtResource("1_fj7yv")
+shader_parameter/base_colour = Color(0, 0, 0.12, 1)
+shader_parameter/colour_red = Color(0.85, 0.16, 0.18, 1)
+shader_parameter/colour_orange = Color(0.9, 0.45, 0.12, 1)
+shader_parameter/colour_yellow = Color(0.95, 0.82, 0.18, 1)
+shader_parameter/colour_green = Color(0.2, 0.72, 0.28, 1)
+shader_parameter/colour_blue = Color(0.16, 0.42, 0.9, 1)
+shader_parameter/colour_indigo = Color(0.34, 0.22, 0.72, 1)
+shader_parameter/colour_violet = Color(0.62, 0.2, 0.78, 1)
+shader_parameter/base_colour_strength = 0.23200001102
+shader_parameter/swirl_colour_strength = 1.138000054055
+shader_parameter/movement_speed = 0.35
+shader_parameter/colour_cycle_speed = 0.1
+shader_parameter/scale = 7.0
+shader_parameter/softness = 0.72
+shader_parameter/curve_strength = 0.18
+shader_parameter/curve_scale = 4.5
+shader_parameter/swirl_density = 16.0
+shader_parameter/swirl_thickness = 0.022
+shader_parameter/swirl_spin_speed = 0.45
+shader_parameter/black_cutoff = 0.035
+
+[node name="World" type="Control" unique_id=550247269]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="." unique_id=1986761198]
+material = SubResource("ShaderMaterial_3qhgt")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=787011880]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -536.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=1407749086]
+layout_mode = 2
+alignment = 1
+
+[node name="ColorRect2" type="ColorRect" parent="VBoxContainer/HBoxContainer" unique_id=1217593456]
+custom_minimum_size = Vector2(16, 16)
+custom_maximum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(1, 1, 1, 0)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/HBoxContainer" unique_id=824267918]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BoardSlot" parent="VBoxContainer/HBoxContainer/HBoxContainer" unique_id=80574491 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot2" parent="VBoxContainer/HBoxContainer/HBoxContainer" unique_id=1916973156 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot3" parent="VBoxContainer/HBoxContainer/HBoxContainer" unique_id=385062439 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer/HBoxContainer" unique_id=1140194286]
+layout_mode = 2
+alignment = 1
+
+[node name="BoardSlot" parent="VBoxContainer/HBoxContainer/HBoxContainer2" unique_id=1933539212 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot2" parent="VBoxContainer/HBoxContainer/HBoxContainer2" unique_id=110404231 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot3" parent="VBoxContainer/HBoxContainer/HBoxContainer2" unique_id=1350753555 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="VBoxContainer/HBoxContainer" unique_id=1459923461]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 2
+
+[node name="BoardSlot" parent="VBoxContainer/HBoxContainer/HBoxContainer3" unique_id=190731932 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot2" parent="VBoxContainer/HBoxContainer/HBoxContainer3" unique_id=811117783 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot3" parent="VBoxContainer/HBoxContainer/HBoxContainer3" unique_id=846533691 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="VBoxContainer/HBoxContainer" unique_id=1048212091]
+custom_minimum_size = Vector2(16, 16)
+custom_maximum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(1, 1, 1, 0)
+
+[node name="ColorRect" type="ColorRect" parent="VBoxContainer" unique_id=1968659070]
+custom_minimum_size = Vector2(32, 32)
+custom_maximum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(1, 1, 1, 0)
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer" unique_id=1051565493]
+layout_mode = 2
+alignment = 1
+
+[node name="ColorRect3" type="ColorRect" parent="VBoxContainer/HBoxContainer2" unique_id=1664269250]
+custom_minimum_size = Vector2(16, 16)
+custom_maximum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(1, 1, 1, 0)
+
+[node name="GridContainer" type="VBoxContainer" parent="VBoxContainer/HBoxContainer2" unique_id=52853620]
+layout_mode = 2
+
+[node name="BoardSlot" parent="VBoxContainer/HBoxContainer2/GridContainer" unique_id=1698868415 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot2" parent="VBoxContainer/HBoxContainer2/GridContainer" unique_id=2144216548 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot3" parent="VBoxContainer/HBoxContainer2/GridContainer" unique_id=1300663445 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot4" parent="VBoxContainer/HBoxContainer2/GridContainer" unique_id=949209816 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot5" parent="VBoxContainer/HBoxContainer2/GridContainer" unique_id=1341714056 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="VBoxContainer/HBoxContainer2" unique_id=453469364]
+custom_minimum_size = Vector2(16, 16)
+custom_maximum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(1, 1, 1, 0)
+
+[node name="GridContainer2" type="VBoxContainer" parent="VBoxContainer/HBoxContainer2" unique_id=1875119993]
+layout_mode = 2
+
+[node name="BoardSlot" parent="VBoxContainer/HBoxContainer2/GridContainer2" unique_id=1125278728 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot2" parent="VBoxContainer/HBoxContainer2/GridContainer2" unique_id=1924593617 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot3" parent="VBoxContainer/HBoxContainer2/GridContainer2" unique_id=296809628 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot4" parent="VBoxContainer/HBoxContainer2/GridContainer2" unique_id=2055198459 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot5" parent="VBoxContainer/HBoxContainer2/GridContainer2" unique_id=803238876 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="GridContainer3" type="VBoxContainer" parent="VBoxContainer/HBoxContainer2" unique_id=1000511273]
+layout_mode = 2
+
+[node name="BoardSlot" parent="VBoxContainer/HBoxContainer2/GridContainer3" unique_id=797991908 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot2" parent="VBoxContainer/HBoxContainer2/GridContainer3" unique_id=37241247 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot3" parent="VBoxContainer/HBoxContainer2/GridContainer3" unique_id=1974985754 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot4" parent="VBoxContainer/HBoxContainer2/GridContainer3" unique_id=760574348 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot5" parent="VBoxContainer/HBoxContainer2/GridContainer3" unique_id=1856793630 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="GridContainer4" type="VBoxContainer" parent="VBoxContainer/HBoxContainer2" unique_id=1848606267]
+layout_mode = 2
+
+[node name="BoardSlot" parent="VBoxContainer/HBoxContainer2/GridContainer4" unique_id=1720966905 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot2" parent="VBoxContainer/HBoxContainer2/GridContainer4" unique_id=1634457083 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot3" parent="VBoxContainer/HBoxContainer2/GridContainer4" unique_id=1619337738 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot4" parent="VBoxContainer/HBoxContainer2/GridContainer4" unique_id=1078368715 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot5" parent="VBoxContainer/HBoxContainer2/GridContainer4" unique_id=610822644 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="GridContainer5" type="VBoxContainer" parent="VBoxContainer/HBoxContainer2" unique_id=1206357622]
+layout_mode = 2
+
+[node name="BoardSlot" parent="VBoxContainer/HBoxContainer2/GridContainer5" unique_id=1801536707 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot2" parent="VBoxContainer/HBoxContainer2/GridContainer5" unique_id=32616647 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot3" parent="VBoxContainer/HBoxContainer2/GridContainer5" unique_id=1065403603 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot4" parent="VBoxContainer/HBoxContainer2/GridContainer5" unique_id=1522080410 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot5" parent="VBoxContainer/HBoxContainer2/GridContainer5" unique_id=1238079803 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="GridContainer6" type="VBoxContainer" parent="VBoxContainer/HBoxContainer2" unique_id=957542007]
+layout_mode = 2
+
+[node name="BoardSlot" parent="VBoxContainer/HBoxContainer2/GridContainer6" unique_id=1889357406 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot2" parent="VBoxContainer/HBoxContainer2/GridContainer6" unique_id=1757092719 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot3" parent="VBoxContainer/HBoxContainer2/GridContainer6" unique_id=1834793319 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot4" parent="VBoxContainer/HBoxContainer2/GridContainer6" unique_id=866172469 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot5" parent="VBoxContainer/HBoxContainer2/GridContainer6" unique_id=558532118 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="GridContainer7" type="VBoxContainer" parent="VBoxContainer/HBoxContainer2" unique_id=812305315]
+layout_mode = 2
+
+[node name="BoardSlot" parent="VBoxContainer/HBoxContainer2/GridContainer7" unique_id=70545470 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot2" parent="VBoxContainer/HBoxContainer2/GridContainer7" unique_id=1415941860 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot3" parent="VBoxContainer/HBoxContainer2/GridContainer7" unique_id=1575339723 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot4" parent="VBoxContainer/HBoxContainer2/GridContainer7" unique_id=1765525194 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot5" parent="VBoxContainer/HBoxContainer2/GridContainer7" unique_id=877882919 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="GridContainer8" type="VBoxContainer" parent="VBoxContainer/HBoxContainer2" unique_id=274290333]
+layout_mode = 2
+
+[node name="BoardSlot" parent="VBoxContainer/HBoxContainer2/GridContainer8" unique_id=305409363 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot2" parent="VBoxContainer/HBoxContainer2/GridContainer8" unique_id=1831522032 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot3" parent="VBoxContainer/HBoxContainer2/GridContainer8" unique_id=117153943 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot4" parent="VBoxContainer/HBoxContainer2/GridContainer8" unique_id=1633558722 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot5" parent="VBoxContainer/HBoxContainer2/GridContainer8" unique_id=1895832099 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="GridContainer9" type="VBoxContainer" parent="VBoxContainer/HBoxContainer2" unique_id=1914383925]
+layout_mode = 2
+
+[node name="BoardSlot" parent="VBoxContainer/HBoxContainer2/GridContainer9" unique_id=1841493575 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot2" parent="VBoxContainer/HBoxContainer2/GridContainer9" unique_id=882605486 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot3" parent="VBoxContainer/HBoxContainer2/GridContainer9" unique_id=1362799553 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot4" parent="VBoxContainer/HBoxContainer2/GridContainer9" unique_id=1546181567 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot5" parent="VBoxContainer/HBoxContainer2/GridContainer9" unique_id=1963409675 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="GridContainer10" type="VBoxContainer" parent="VBoxContainer/HBoxContainer2" unique_id=376501022]
+layout_mode = 2
+
+[node name="BoardSlot" parent="VBoxContainer/HBoxContainer2/GridContainer10" unique_id=47635413 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot2" parent="VBoxContainer/HBoxContainer2/GridContainer10" unique_id=374991785 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot3" parent="VBoxContainer/HBoxContainer2/GridContainer10" unique_id=2065258051 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot4" parent="VBoxContainer/HBoxContainer2/GridContainer10" unique_id=706880087 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot5" parent="VBoxContainer/HBoxContainer2/GridContainer10" unique_id=2135247927 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="GridContainer11" type="VBoxContainer" parent="VBoxContainer/HBoxContainer2" unique_id=1613850381]
+layout_mode = 2
+
+[node name="BoardSlot" parent="VBoxContainer/HBoxContainer2/GridContainer11" unique_id=624391349 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot2" parent="VBoxContainer/HBoxContainer2/GridContainer11" unique_id=469638297 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot3" parent="VBoxContainer/HBoxContainer2/GridContainer11" unique_id=430286213 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot4" parent="VBoxContainer/HBoxContainer2/GridContainer11" unique_id=34769813 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot5" parent="VBoxContainer/HBoxContainer2/GridContainer11" unique_id=1097499100 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="GridContainer12" type="VBoxContainer" parent="VBoxContainer/HBoxContainer2" unique_id=199926118]
+layout_mode = 2
+
+[node name="BoardSlot" parent="VBoxContainer/HBoxContainer2/GridContainer12" unique_id=510265699 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot2" parent="VBoxContainer/HBoxContainer2/GridContainer12" unique_id=1460684194 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot3" parent="VBoxContainer/HBoxContainer2/GridContainer12" unique_id=648476621 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot4" parent="VBoxContainer/HBoxContainer2/GridContainer12" unique_id=134849353 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot5" parent="VBoxContainer/HBoxContainer2/GridContainer12" unique_id=1869717258 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="VBoxContainer/HBoxContainer2" unique_id=1730075864]
+custom_minimum_size = Vector2(16, 16)
+custom_maximum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(1, 1, 1, 0)
+
+[node name="GridContainer13" type="VBoxContainer" parent="VBoxContainer/HBoxContainer2" unique_id=1287379068]
+layout_mode = 2
+
+[node name="BoardSlot" parent="VBoxContainer/HBoxContainer2/GridContainer13" unique_id=1369212482 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot2" parent="VBoxContainer/HBoxContainer2/GridContainer13" unique_id=118724715 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot3" parent="VBoxContainer/HBoxContainer2/GridContainer13" unique_id=2092774297 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot4" parent="VBoxContainer/HBoxContainer2/GridContainer13" unique_id=1603685384 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="BoardSlot5" parent="VBoxContainer/HBoxContainer2/GridContainer13" unique_id=1456573072 instance=ExtResource("1_f3sb7")]
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="VBoxContainer/HBoxContainer2" unique_id=864413743]
+custom_minimum_size = Vector2(16, 16)
+custom_maximum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(1, 1, 1, 0)
+
+[node name="ColorRect2" type="ColorRect" parent="VBoxContainer" unique_id=304823644]
+custom_minimum_size = Vector2(16, 16)
+custom_maximum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(1, 1, 1, 0)

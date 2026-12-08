@@ -1,8 +1,7 @@
-[gd_scene load_steps=2 format=3 uid="uid://dr6simhb4kqjo"]
+[gd_scene format=3 uid="uid://dr6simhb4kqjo"]
 
 [sub_resource type="GDScript" id="GDScript_c24ra"]
 script/source = "extends Polygon2D
-class_name PolygonFrame
 
 @export var width: int = 64
 @export var height: int = 64
@@ -25,7 +24,7 @@ func _ready() -> void:
 	self.color = color_override
 "
 
-[node name="Frame" type="Polygon2D"]
+[node name="Frame" type="Polygon2D" unique_id=972714467]
 color = Color(0.49803922, 0.49803922, 0.49803922, 0.49803922)
 polygon = PackedVector2Array(0, 0, 64, 0, 64, 64, 0, 64)
 script = SubResource("GDScript_c24ra")
