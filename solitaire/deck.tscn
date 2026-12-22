@@ -1,0 +1,506 @@
+[gd_scene format=3 uid="uid://dpql3pb8o45on"]
+
+[ext_resource type="Script" uid="uid://cojrdakp42q4p" path="res://deck.gd" id="1_f0yuw"]
+[ext_resource type="Texture2D" uid="uid://cpno2pbhgoo8b" path="res://assets/card_game_gfx/cards/card_backs/blue_back_suits_dark.png" id="1_nxs2u"]
+
+[node name="Deck" type="Control" unique_id=481207550]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_f0yuw")
+
+[node name="DeckTemplate" type="TextureRect" parent="." unique_id=588472719]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -54.0
+offset_right = 40.0
+offset_bottom = 54.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="Cards" type="Control" parent="." unique_id=1537112753]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="@TextureRect@324624" type="TextureRect" parent="Cards" unique_id=693354390]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-52, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324625" type="TextureRect" parent="Cards" unique_id=1303857485]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-51, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324626" type="TextureRect" parent="Cards" unique_id=721635830]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-50, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324627" type="TextureRect" parent="Cards" unique_id=817390627]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-49, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324628" type="TextureRect" parent="Cards" unique_id=818586788]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-48, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324629" type="TextureRect" parent="Cards" unique_id=693114082]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-47, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324630" type="TextureRect" parent="Cards" unique_id=1039475472]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-46, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324631" type="TextureRect" parent="Cards" unique_id=930003948]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-45, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324632" type="TextureRect" parent="Cards" unique_id=1370954110]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-44, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324633" type="TextureRect" parent="Cards" unique_id=2137845421]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-43, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324634" type="TextureRect" parent="Cards" unique_id=1767497781]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-42, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324635" type="TextureRect" parent="Cards" unique_id=739247586]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-41, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324636" type="TextureRect" parent="Cards" unique_id=21604559]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-40, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324637" type="TextureRect" parent="Cards" unique_id=1792051322]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-39, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324638" type="TextureRect" parent="Cards" unique_id=329905340]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-38, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324639" type="TextureRect" parent="Cards" unique_id=498302210]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-37, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324640" type="TextureRect" parent="Cards" unique_id=2110195323]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-36, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324641" type="TextureRect" parent="Cards" unique_id=614273170]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-35, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324642" type="TextureRect" parent="Cards" unique_id=2121475368]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-34, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324643" type="TextureRect" parent="Cards" unique_id=407234465]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-33, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324644" type="TextureRect" parent="Cards" unique_id=338227040]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-32, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324645" type="TextureRect" parent="Cards" unique_id=1127039102]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-31, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324646" type="TextureRect" parent="Cards" unique_id=1013657249]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-30, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324647" type="TextureRect" parent="Cards" unique_id=52159809]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-29, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324648" type="TextureRect" parent="Cards" unique_id=1874902373]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-28, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324649" type="TextureRect" parent="Cards" unique_id=1310692116]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-27, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324650" type="TextureRect" parent="Cards" unique_id=149111328]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-26, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324651" type="TextureRect" parent="Cards" unique_id=1778153047]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-25, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324652" type="TextureRect" parent="Cards" unique_id=132658437]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-24, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324653" type="TextureRect" parent="Cards" unique_id=62067583]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-23, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324654" type="TextureRect" parent="Cards" unique_id=1788872060]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-22, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324655" type="TextureRect" parent="Cards" unique_id=32124619]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-21, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324656" type="TextureRect" parent="Cards" unique_id=2011228765]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-20, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324657" type="TextureRect" parent="Cards" unique_id=1306469970]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-19, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324658" type="TextureRect" parent="Cards" unique_id=659451097]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-18, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324659" type="TextureRect" parent="Cards" unique_id=800526958]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-17, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324660" type="TextureRect" parent="Cards" unique_id=1161206585]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-16, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324661" type="TextureRect" parent="Cards" unique_id=124588978]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-15, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324662" type="TextureRect" parent="Cards" unique_id=227069888]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-14, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324663" type="TextureRect" parent="Cards" unique_id=477411287]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-13, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324664" type="TextureRect" parent="Cards" unique_id=486768812]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-12, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324665" type="TextureRect" parent="Cards" unique_id=1869630546]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-11, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324666" type="TextureRect" parent="Cards" unique_id=1791968016]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-10, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324667" type="TextureRect" parent="Cards" unique_id=1110004272]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-9, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324668" type="TextureRect" parent="Cards" unique_id=392677587]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-8, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324669" type="TextureRect" parent="Cards" unique_id=1668367666]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-7, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324670" type="TextureRect" parent="Cards" unique_id=43272355]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-6, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324671" type="TextureRect" parent="Cards" unique_id=1737335239]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-5, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324672" type="TextureRect" parent="Cards" unique_id=301189327]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-4, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324673" type="TextureRect" parent="Cards" unique_id=812005831]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-3, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324674" type="TextureRect" parent="Cards" unique_id=387142717]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-2, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3
+
+[node name="@TextureRect@324675" type="TextureRect" parent="Cards" unique_id=1589103791]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-1, 0)
+texture = ExtResource("1_nxs2u")
+expand_mode = 3

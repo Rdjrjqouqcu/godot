@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://dh01i0xk2rd18" path="res://assets/card_game_gfx/cards/card_heart_1.png" id="2_7mycd"]
 [ext_resource type="Texture2D" uid="uid://bra2ycvi5qoq4" path="res://assets/card_game_gfx/cards/card_diamond_1.png" id="3_272bh"]
 [ext_resource type="Texture2D" uid="uid://c1no8y38makvl" path="res://assets/card_game_gfx/cards/card_clubs_1.png" id="4_5vw27"]
-[ext_resource type="Texture2D" uid="uid://cpno2pbhgoo8b" path="res://assets/card_game_gfx/cards/card_backs/blue_back_suits_dark.png" id="5_kek77"]
+[ext_resource type="PackedScene" uid="uid://dpql3pb8o45on" path="res://deck.tscn" id="5_lquwl"]
 
 [node name="Main" type="Control" unique_id=1707941525]
 layout_mode = 3
@@ -52,9 +52,10 @@ layout_mode = 2
 size_flags_horizontal = 6
 alignment = 1
 
-[node name="Spades" type="CenterContainer" parent="MarginContainer/Aces" unique_id=540421341]
-custom_minimum_size = Vector2(100, 100)
+[node name="Spades" type="MarginContainer" parent="MarginContainer/Aces" unique_id=767588681]
 layout_mode = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_right = 4
 
 [node name="SpadeStack" type="TextureRect" parent="MarginContainer/Aces/Spades" unique_id=1898327360]
 self_modulate = Color(1, 1, 1, 0.2509804)
@@ -64,9 +65,10 @@ layout_mode = 2
 texture = ExtResource("1_lquwl")
 expand_mode = 3
 
-[node name="Hearts" type="CenterContainer" parent="MarginContainer/Aces" unique_id=420782907]
-custom_minimum_size = Vector2(100, 100)
+[node name="Hearts" type="MarginContainer" parent="MarginContainer/Aces" unique_id=967536643]
 layout_mode = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_right = 4
 
 [node name="HeartStack" type="TextureRect" parent="MarginContainer/Aces/Hearts" unique_id=1507260427]
 self_modulate = Color(1, 1, 1, 0.2509804)
@@ -76,9 +78,10 @@ layout_mode = 2
 texture = ExtResource("2_7mycd")
 expand_mode = 3
 
-[node name="Diamonds" type="CenterContainer" parent="MarginContainer/Aces" unique_id=378681491]
-custom_minimum_size = Vector2(100, 100)
+[node name="Diamonds" type="MarginContainer" parent="MarginContainer/Aces" unique_id=307257206]
 layout_mode = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_right = 4
 
 [node name="DiamondStack" type="TextureRect" parent="MarginContainer/Aces/Diamonds" unique_id=527228513]
 self_modulate = Color(1, 1, 1, 0.2509804)
@@ -88,9 +91,10 @@ layout_mode = 2
 texture = ExtResource("3_272bh")
 expand_mode = 3
 
-[node name="Clubs" type="CenterContainer" parent="MarginContainer/Aces" unique_id=1137582114]
-custom_minimum_size = Vector2(100, 100)
+[node name="Clubs" type="MarginContainer" parent="MarginContainer/Aces" unique_id=410381037]
 layout_mode = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_right = 4
 
 [node name="ClubStack" type="TextureRect" parent="MarginContainer/Aces/Clubs" unique_id=205873832]
 self_modulate = Color(1, 1, 1, 0.2509804)
@@ -139,9 +143,5 @@ expand_mode = 3
 custom_minimum_size = Vector2(50, 0)
 layout_mode = 2
 
-[node name="DeckStack" type="TextureRect" parent="MarginContainer/Draw" unique_id=446105939]
-custom_minimum_size = Vector2(80, 108)
-custom_maximum_size = Vector2(80, 108)
+[node name="Deck" parent="MarginContainer/Draw" unique_id=481207550 instance=ExtResource("5_lquwl")]
 layout_mode = 2
-texture = ExtResource("5_kek77")
-expand_mode = 3
