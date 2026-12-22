@@ -1,0 +1,147 @@
+[gd_scene format=3 uid="uid://rg8k6xv7iq2r"]
+
+[ext_resource type="Texture2D" uid="uid://duae113mhp21o" path="res://assets/card_game_gfx/cards/card_spade_1.png" id="1_lquwl"]
+[ext_resource type="Texture2D" uid="uid://dh01i0xk2rd18" path="res://assets/card_game_gfx/cards/card_heart_1.png" id="2_7mycd"]
+[ext_resource type="Texture2D" uid="uid://bra2ycvi5qoq4" path="res://assets/card_game_gfx/cards/card_diamond_1.png" id="3_272bh"]
+[ext_resource type="Texture2D" uid="uid://c1no8y38makvl" path="res://assets/card_game_gfx/cards/card_clubs_1.png" id="4_5vw27"]
+[ext_resource type="Texture2D" uid="uid://cpno2pbhgoo8b" path="res://assets/card_game_gfx/cards/card_backs/blue_back_suits_dark.png" id="5_kek77"]
+
+[node name="Main" type="Control" unique_id=1707941525]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Left" type="HBoxContainer" parent="." unique_id=1481243811]
+layout_mode = 1
+offset_right = 65.0
+offset_bottom = 108.0
+size_flags_horizontal = 0
+
+[node name="Button" type="Button" parent="Left" unique_id=2123889128]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Restart"
+
+[node name="Label" type="Label" parent="Left" unique_id=1401240638]
+layout_mode = 2
+text = "other settings
+etc"
+horizontal_alignment = 1
+
+[node name="CheckButton" type="CheckButton" parent="Left" unique_id=847368876]
+layout_mode = 2
+text = "Hints"
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=346080906]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 108.0
+grow_horizontal = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="Aces" type="HBoxContainer" parent="MarginContainer" unique_id=1428253155]
+layout_mode = 2
+size_flags_horizontal = 6
+alignment = 1
+
+[node name="Spades" type="CenterContainer" parent="MarginContainer/Aces" unique_id=540421341]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="SpadeStack" type="TextureRect" parent="MarginContainer/Aces/Spades" unique_id=1898327360]
+self_modulate = Color(1, 1, 1, 0.2509804)
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 2
+texture = ExtResource("1_lquwl")
+expand_mode = 3
+
+[node name="Hearts" type="CenterContainer" parent="MarginContainer/Aces" unique_id=420782907]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="HeartStack" type="TextureRect" parent="MarginContainer/Aces/Hearts" unique_id=1507260427]
+self_modulate = Color(1, 1, 1, 0.2509804)
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 2
+texture = ExtResource("2_7mycd")
+expand_mode = 3
+
+[node name="Diamonds" type="CenterContainer" parent="MarginContainer/Aces" unique_id=378681491]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="DiamondStack" type="TextureRect" parent="MarginContainer/Aces/Diamonds" unique_id=527228513]
+self_modulate = Color(1, 1, 1, 0.2509804)
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 2
+texture = ExtResource("3_272bh")
+expand_mode = 3
+
+[node name="Clubs" type="CenterContainer" parent="MarginContainer/Aces" unique_id=1137582114]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="ClubStack" type="TextureRect" parent="MarginContainer/Aces/Clubs" unique_id=205873832]
+self_modulate = Color(1, 1, 1, 0.2509804)
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 2
+texture = ExtResource("4_5vw27")
+expand_mode = 3
+
+[node name="Draw" type="HBoxContainer" parent="MarginContainer" unique_id=112672502]
+layout_mode = 2
+size_flags_horizontal = 10
+alignment = 2
+
+[node name="Visible" type="CenterContainer" parent="MarginContainer/Draw" unique_id=483185896]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="VisibleStack" type="TextureRect" parent="MarginContainer/Draw/Visible" unique_id=86828693]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(-40, 0)
+texture = ExtResource("1_lquwl")
+expand_mode = 3
+
+[node name="VisibleStack2" type="TextureRect" parent="MarginContainer/Draw/Visible" unique_id=305955591]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(-20, 0)
+texture = ExtResource("1_lquwl")
+expand_mode = 3
+
+[node name="VisibleStack3" type="TextureRect" parent="MarginContainer/Draw/Visible" unique_id=2100743076]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 2
+offset_transform_enabled = true
+texture = ExtResource("1_lquwl")
+expand_mode = 3
+
+[node name="Container" type="Control" parent="MarginContainer/Draw" unique_id=1186374238]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+
+[node name="DeckStack" type="TextureRect" parent="MarginContainer/Draw" unique_id=446105939]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 2
+texture = ExtResource("5_kek77")
+expand_mode = 3
