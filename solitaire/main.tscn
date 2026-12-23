@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://bra2ycvi5qoq4" path="res://assets/card_game_gfx/cards/card_diamond_1.png" id="3_272bh"]
 [ext_resource type="Texture2D" uid="uid://c1no8y38makvl" path="res://assets/card_game_gfx/cards/card_clubs_1.png" id="4_5vw27"]
 [ext_resource type="PackedScene" uid="uid://dpql3pb8o45on" path="res://deck.tscn" id="5_lquwl"]
+[ext_resource type="PackedScene" uid="uid://d1rhr2sicnsl2" path="res://stack.tscn" id="8_5vw27"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_3qhgt"]
 shader = ExtResource("1_7mycd")
@@ -48,9 +49,195 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=54217515]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer" unique_id=346080906]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="Aces" type="HBoxContainer" parent="VBoxContainer/MarginContainer" unique_id=1428253155]
+layout_mode = 2
+size_flags_horizontal = 6
+alignment = 1
+
+[node name="Spades" type="MarginContainer" parent="VBoxContainer/MarginContainer/Aces" unique_id=767588681]
+layout_mode = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_right = 4
+
+[node name="SpadeStack" type="TextureRect" parent="VBoxContainer/MarginContainer/Aces/Spades" unique_id=1898327360]
+self_modulate = Color(0.5019608, 0.5019608, 0.5019608, 1)
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 2
+texture = ExtResource("1_lquwl")
+expand_mode = 3
+
+[node name="Hearts" type="MarginContainer" parent="VBoxContainer/MarginContainer/Aces" unique_id=967536643]
+layout_mode = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_right = 4
+
+[node name="HeartStack" type="TextureRect" parent="VBoxContainer/MarginContainer/Aces/Hearts" unique_id=1507260427]
+self_modulate = Color(0.5019608, 0.5019608, 0.5019608, 1)
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 2
+texture = ExtResource("2_7mycd")
+expand_mode = 3
+
+[node name="Diamonds" type="MarginContainer" parent="VBoxContainer/MarginContainer/Aces" unique_id=307257206]
+layout_mode = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_right = 4
+
+[node name="DiamondStack" type="TextureRect" parent="VBoxContainer/MarginContainer/Aces/Diamonds" unique_id=527228513]
+self_modulate = Color(0.5019608, 0.5019608, 0.5019608, 1)
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 2
+texture = ExtResource("3_272bh")
+expand_mode = 3
+
+[node name="Clubs" type="MarginContainer" parent="VBoxContainer/MarginContainer/Aces" unique_id=410381037]
+layout_mode = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_right = 4
+
+[node name="ClubStack" type="TextureRect" parent="VBoxContainer/MarginContainer/Aces/Clubs" unique_id=205873832]
+self_modulate = Color(0.5019608, 0.5019608, 0.5019608, 1)
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 2
+texture = ExtResource("4_5vw27")
+expand_mode = 3
+
+[node name="Draw" type="HBoxContainer" parent="VBoxContainer/MarginContainer" unique_id=112672502]
+layout_mode = 2
+size_flags_horizontal = 10
+alignment = 2
+
+[node name="Visible" type="CenterContainer" parent="VBoxContainer/MarginContainer/Draw" unique_id=483185896]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="VisibleStack" type="TextureRect" parent="VBoxContainer/MarginContainer/Draw/Visible" unique_id=86828693]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(-40, 0)
+texture = ExtResource("1_lquwl")
+expand_mode = 3
+
+[node name="VisibleStack2" type="TextureRect" parent="VBoxContainer/MarginContainer/Draw/Visible" unique_id=305955591]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(-20, 0)
+texture = ExtResource("1_lquwl")
+expand_mode = 3
+
+[node name="VisibleStack3" type="TextureRect" parent="VBoxContainer/MarginContainer/Draw/Visible" unique_id=2100743076]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 2
+offset_transform_enabled = true
+texture = ExtResource("1_lquwl")
+expand_mode = 3
+
+[node name="Container" type="Control" parent="VBoxContainer/MarginContainer/Draw" unique_id=1186374238]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+
+[node name="Deck" parent="VBoxContainer/MarginContainer/Draw" unique_id=481207550 instance=ExtResource("5_lquwl")]
+layout_mode = 2
+
+[node name="Control" type="Control" parent="VBoxContainer" unique_id=1436243403]
+custom_minimum_size = Vector2(10, 10)
+custom_maximum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Board" type="HBoxContainer" parent="VBoxContainer" unique_id=239798320]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/Board" unique_id=1249895689]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_right = 8
+
+[node name="Stack0" parent="VBoxContainer/Board/MarginContainer" unique_id=2012802090 instance=ExtResource("8_5vw27")]
+layout_mode = 2
+
+[node name="MarginContainer2" type="MarginContainer" parent="VBoxContainer/Board" unique_id=537677031]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_right = 8
+
+[node name="Stack1" parent="VBoxContainer/Board/MarginContainer2" unique_id=98925426 instance=ExtResource("8_5vw27")]
+layout_mode = 2
+stack_position = 1
+
+[node name="MarginContainer3" type="MarginContainer" parent="VBoxContainer/Board" unique_id=820879123]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_right = 8
+
+[node name="Stack2" parent="VBoxContainer/Board/MarginContainer3" unique_id=1658143826 instance=ExtResource("8_5vw27")]
+layout_mode = 2
+stack_position = 2
+
+[node name="MarginContainer4" type="MarginContainer" parent="VBoxContainer/Board" unique_id=552262260]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_right = 8
+
+[node name="Stack3" parent="VBoxContainer/Board/MarginContainer4" unique_id=941556157 instance=ExtResource("8_5vw27")]
+layout_mode = 2
+stack_position = 3
+
+[node name="MarginContainer5" type="MarginContainer" parent="VBoxContainer/Board" unique_id=1115563163]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_right = 8
+
+[node name="Stack4" parent="VBoxContainer/Board/MarginContainer5" unique_id=2082364218 instance=ExtResource("8_5vw27")]
+layout_mode = 2
+stack_position = 4
+
+[node name="MarginContainer6" type="MarginContainer" parent="VBoxContainer/Board" unique_id=543533986]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_right = 8
+
+[node name="Stack5" parent="VBoxContainer/Board/MarginContainer6" unique_id=522837891 instance=ExtResource("8_5vw27")]
+layout_mode = 2
+stack_position = 5
+
+[node name="MarginContainer7" type="MarginContainer" parent="VBoxContainer/Board" unique_id=739143980]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_right = 8
+
+[node name="Stack6" parent="VBoxContainer/Board/MarginContainer7" unique_id=1622681207 instance=ExtResource("8_5vw27")]
+layout_mode = 2
+stack_position = 6
+
 [node name="Left" type="HBoxContainer" parent="." unique_id=1481243811]
 layout_mode = 1
-offset_right = 65.0
+offset_right = 270.0
 offset_bottom = 108.0
 size_flags_horizontal = 0
 
@@ -69,113 +256,3 @@ horizontal_alignment = 1
 [node name="CheckButton" type="CheckButton" parent="Left" unique_id=847368876]
 layout_mode = 2
 text = "Hints"
-
-[node name="MarginContainer" type="MarginContainer" parent="." unique_id=346080906]
-layout_mode = 1
-anchors_preset = 10
-anchor_right = 1.0
-offset_bottom = 108.0
-grow_horizontal = 2
-theme_override_constants/margin_left = 8
-theme_override_constants/margin_top = 8
-theme_override_constants/margin_right = 8
-theme_override_constants/margin_bottom = 8
-
-[node name="Aces" type="HBoxContainer" parent="MarginContainer" unique_id=1428253155]
-layout_mode = 2
-size_flags_horizontal = 6
-alignment = 1
-
-[node name="Spades" type="MarginContainer" parent="MarginContainer/Aces" unique_id=767588681]
-layout_mode = 2
-theme_override_constants/margin_left = 4
-theme_override_constants/margin_right = 4
-
-[node name="SpadeStack" type="TextureRect" parent="MarginContainer/Aces/Spades" unique_id=1898327360]
-self_modulate = Color(0.5019608, 0.5019608, 0.5019608, 1)
-custom_minimum_size = Vector2(80, 108)
-custom_maximum_size = Vector2(80, 108)
-layout_mode = 2
-texture = ExtResource("1_lquwl")
-expand_mode = 3
-
-[node name="Hearts" type="MarginContainer" parent="MarginContainer/Aces" unique_id=967536643]
-layout_mode = 2
-theme_override_constants/margin_left = 4
-theme_override_constants/margin_right = 4
-
-[node name="HeartStack" type="TextureRect" parent="MarginContainer/Aces/Hearts" unique_id=1507260427]
-self_modulate = Color(0.5019608, 0.5019608, 0.5019608, 1)
-custom_minimum_size = Vector2(80, 108)
-custom_maximum_size = Vector2(80, 108)
-layout_mode = 2
-texture = ExtResource("2_7mycd")
-expand_mode = 3
-
-[node name="Diamonds" type="MarginContainer" parent="MarginContainer/Aces" unique_id=307257206]
-layout_mode = 2
-theme_override_constants/margin_left = 4
-theme_override_constants/margin_right = 4
-
-[node name="DiamondStack" type="TextureRect" parent="MarginContainer/Aces/Diamonds" unique_id=527228513]
-self_modulate = Color(0.5019608, 0.5019608, 0.5019608, 1)
-custom_minimum_size = Vector2(80, 108)
-custom_maximum_size = Vector2(80, 108)
-layout_mode = 2
-texture = ExtResource("3_272bh")
-expand_mode = 3
-
-[node name="Clubs" type="MarginContainer" parent="MarginContainer/Aces" unique_id=410381037]
-layout_mode = 2
-theme_override_constants/margin_left = 4
-theme_override_constants/margin_right = 4
-
-[node name="ClubStack" type="TextureRect" parent="MarginContainer/Aces/Clubs" unique_id=205873832]
-self_modulate = Color(0.5019608, 0.5019608, 0.5019608, 1)
-custom_minimum_size = Vector2(80, 108)
-custom_maximum_size = Vector2(80, 108)
-layout_mode = 2
-texture = ExtResource("4_5vw27")
-expand_mode = 3
-
-[node name="Draw" type="HBoxContainer" parent="MarginContainer" unique_id=112672502]
-layout_mode = 2
-size_flags_horizontal = 10
-alignment = 2
-
-[node name="Visible" type="CenterContainer" parent="MarginContainer/Draw" unique_id=483185896]
-custom_minimum_size = Vector2(100, 100)
-layout_mode = 2
-
-[node name="VisibleStack" type="TextureRect" parent="MarginContainer/Draw/Visible" unique_id=86828693]
-custom_minimum_size = Vector2(80, 108)
-custom_maximum_size = Vector2(80, 108)
-layout_mode = 2
-offset_transform_enabled = true
-offset_transform_position = Vector2(-40, 0)
-texture = ExtResource("1_lquwl")
-expand_mode = 3
-
-[node name="VisibleStack2" type="TextureRect" parent="MarginContainer/Draw/Visible" unique_id=305955591]
-custom_minimum_size = Vector2(80, 108)
-custom_maximum_size = Vector2(80, 108)
-layout_mode = 2
-offset_transform_enabled = true
-offset_transform_position = Vector2(-20, 0)
-texture = ExtResource("1_lquwl")
-expand_mode = 3
-
-[node name="VisibleStack3" type="TextureRect" parent="MarginContainer/Draw/Visible" unique_id=2100743076]
-custom_minimum_size = Vector2(80, 108)
-custom_maximum_size = Vector2(80, 108)
-layout_mode = 2
-offset_transform_enabled = true
-texture = ExtResource("1_lquwl")
-expand_mode = 3
-
-[node name="Container" type="Control" parent="MarginContainer/Draw" unique_id=1186374238]
-custom_minimum_size = Vector2(50, 0)
-layout_mode = 2
-
-[node name="Deck" parent="MarginContainer/Draw" unique_id=481207550 instance=ExtResource("5_lquwl")]
-layout_mode = 2

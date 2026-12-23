@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://d1rhr2sicnsl2"]
+
+[ext_resource type="Script" uid="uid://dt252m0ou2w2c" path="res://stack.gd" id="1_7c0hu"]
+[ext_resource type="Texture2D" uid="uid://dt6lpevw5y5qj" path="res://assets/card_game_gfx/cards/card_backs/black_back_plain.png" id="1_hmspu"]
+
+[node name="Stack" type="Control" unique_id=2012802090]
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_7c0hu")
+
+[node name="Stack0" type="TextureRect" parent="." unique_id=1963542544]
+self_modulate = Color(0.5019608, 0.5019608, 0.5019608, 1)
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 108.0
+texture = ExtResource("1_hmspu")
+expand_mode = 3
+
+[node name="Stackin" type="TextureRect" parent="Stack0" unique_id=211713296]
+self_modulate = Color(0.5019608, 0.5019608, 0.5019608, 1)
+custom_minimum_size = Vector2(80, 108)
+custom_maximum_size = Vector2(80, 108)
+layout_mode = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 20)
+texture = ExtResource("1_hmspu")
+expand_mode = 3
