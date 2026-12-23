@@ -10,7 +10,7 @@ layout_mode = 3
 anchors_preset = 0
 script = ExtResource("1_7c0hu")
 
-[node name="Stack0" type="TextureRect" parent="." unique_id=1963542544]
+[node name="StackTemplate" type="TextureRect" parent="." unique_id=1963542544]
 self_modulate = Color(0.5019608, 0.5019608, 0.5019608, 1)
 custom_minimum_size = Vector2(80, 108)
 custom_maximum_size = Vector2(80, 108)
@@ -20,7 +20,7 @@ offset_bottom = 108.0
 texture = ExtResource("1_hmspu")
 expand_mode = 3
 
-[node name="Stackin" type="TextureRect" parent="Stack0" unique_id=211713296]
+[node name="Stackin" type="TextureRect" parent="StackTemplate" unique_id=211713296]
 self_modulate = Color(0.5019608, 0.5019608, 0.5019608, 1)
 custom_minimum_size = Vector2(80, 108)
 custom_maximum_size = Vector2(80, 108)
@@ -29,3 +29,11 @@ offset_transform_enabled = true
 offset_transform_position = Vector2(0, 20)
 texture = ExtResource("1_hmspu")
 expand_mode = 3
+
+[node name="Cards" type="Control" parent="." unique_id=1424889741]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
