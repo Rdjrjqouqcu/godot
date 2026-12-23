@@ -1,10 +1,10 @@
-@tool
 extends Control
 class_name Deck
 
-@export var card_count: int = 52
 
-@export_tool_button("refresh") var refresh = refresh_stack
+
+var card_count: int = 52
+
 
 
 
@@ -14,7 +14,7 @@ func refresh_stack():
 		c.queue_free()
 	for i in range(card_count):
 		var inst = Constants.get_card_texture(null)
-		inst.offset_transform_position = Vector2(i - card_count, 0)
+		inst.offset_transform_position = Vector2(i - card_count + 1, 0)
 		$Cards.add_child(inst)
 
 
