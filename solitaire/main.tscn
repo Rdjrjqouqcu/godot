@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://rg8k6xv7iq2r"]
 
+[ext_resource type="Script" uid="uid://4q0vqv28ne5y" path="res://main.gd" id="1_5vw27"]
 [ext_resource type="Shader" uid="uid://d4avt10cmaqjl" path="res://assets/trippy_background.gdshader" id="1_7mycd"]
 [ext_resource type="Texture2D" uid="uid://duae113mhp21o" path="res://assets/card_game_gfx/cards/card_spade_1.png" id="1_lquwl"]
 [ext_resource type="Texture2D" uid="uid://dh01i0xk2rd18" path="res://assets/card_game_gfx/cards/card_heart_1.png" id="2_7mycd"]
@@ -38,6 +39,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_5vw27")
 
 [node name="Shader" type="ColorRect" parent="." unique_id=724697259]
 material = SubResource("ShaderMaterial_3qhgt")
@@ -247,12 +249,12 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 text = "Restart"
 
+[node name="CheckButton" type="CheckButton" parent="Left" unique_id=847368876]
+layout_mode = 2
+text = "Hints"
+
 [node name="Label" type="Label" parent="Left" unique_id=1401240638]
 layout_mode = 2
 text = "other settings
 etc"
 horizontal_alignment = 1
-
-[node name="CheckButton" type="CheckButton" parent="Left" unique_id=847368876]
-layout_mode = 2
-text = "Hints"
